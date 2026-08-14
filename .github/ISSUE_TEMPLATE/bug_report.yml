@@ -1,0 +1,62 @@
+name: Zgłoszenie błędu
+description: Zgłoś powtarzalny problem z działaniem projektu.
+title: "[Błąd]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dziękujemy za zgłoszenie. Nie umieszczaj tutaj haseł, kluczy, danych uczniów ani innych informacji poufnych.
+  - type: input
+    id: project-version
+    attributes:
+      label: Projekt i wersja
+      description: Podaj nazwę projektu oraz wersję, wydanie lub commit.
+      placeholder: class_hunter, wersja 4.1.1
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Opis problemu
+      description: Napisz, co nie działa i jaki jest wpływ problemu.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Kroki odtworzenia
+      description: Podaj możliwie dokładną kolejność czynności prowadzących do błędu.
+      placeholder: |
+        1. Uruchom...
+        2. Wybierz...
+        3. Zaobserwuj...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Oczekiwane działanie
+      description: Opisz, co powinno wydarzyć się zamiast błędu.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Środowisko
+      description: Podaj system, przeglądarkę lub inne informacje potrzebne do odtworzenia problemu.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dodatkowe materiały
+      description: Dodaj bezpieczne logi lub zrzuty ekranu, jeśli pomagają zrozumieć problem.
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Potwierdzenia
+      options:
+        - label: Sprawdziłem istniejące zgłoszenia i nie znalazłem duplikatu.
+          required: true
+        - label: Usunąłem z materiałów dane osobowe, hasła, klucze i inne informacje poufne.
+          required: true
