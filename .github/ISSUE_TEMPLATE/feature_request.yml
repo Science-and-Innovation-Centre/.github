@@ -1,0 +1,42 @@
+name: Propozycja funkcji
+description: Zaproponuj usprawnienie projektu lub nowe zastosowanie edukacyjne.
+title: "[Propozycja]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Potrzeba lub problem
+      description: Opisz sytuację, którą proponowana zmiana ma poprawić.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proponowane rozwiązanie
+      description: Wyjaśnij, jak funkcja powinna działać z perspektywy użytkownika.
+    validations:
+      required: true
+  - type: textarea
+    id: educational-value
+    attributes:
+      label: Wartość edukacyjna
+      description: Jeśli dotyczy, opisz korzyść dla uczniów, nauczycieli lub prowadzących zajęcia.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Rozważane alternatywy
+      description: Opisz inne sposoby rozwiązania problemu.
+  - type: textarea
+    id: context
+    attributes:
+      label: Dodatkowy kontekst
+      description: Dodaj szkice, przykłady lub odnośniki, które ułatwią ocenę propozycji.
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Potwierdzenie
+      options:
+        - label: Sprawdziłem istniejące zgłoszenia i nie znalazłem podobnej propozycji.
+          required: true
